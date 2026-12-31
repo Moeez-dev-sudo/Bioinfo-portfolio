@@ -1,7 +1,7 @@
 > BIOINFORMATICS LEARNING PORTFOLIOA 
 - 25-week Bioinformatics Learning Portfolio: 21 Dec 2026 to 13 Jun 2027: BS Biotechnology student at UVAS, Lahore: built around free resources, command-line             workflows,   scripts, core projects.
-- CURRENT STATUS (AS OF DEC 2026)Completed: GitHub repo setup with README.md and log.md, Central dogma, FASTA/FASTQ basics, initial curl sequence download, and Unix     shell Lessons 1-6.
-- Up Next: Unix shell Lesson 7 with grep and find, combining commands, and Project 1 (Gene Dossier).
+- CURRENT STATUS (AS OF DEC 2026)Completed:CURRENT STATUS (AS OF DEC 2026): Completed: GitHub repo setup with README.md and log.md, Central dogma, FASTA/FASTQ basics,   initial curl sequence download, and Unix shell Lessons 1-7 (grep -i/-w/-E, regex anchors, find with quoted wildcards, pipes, command substitution $(), loops,          positional args, and scripting).
+- Up Next: Project 1 (Gene Dossier).
 - STACK AND WORKFLOWShell and Data Prep: Linux/Unix, Bash pipelines, curl, GitHub web and Codespaces Source Control.   Programming and Biology: Python, Biopython        (SeqIO, Entrez, PairwiseAligner), ROSALIND (~8 problems).   Stats and Visualization: R, dplyr, ggplot2, GEO2R, volcano plots, PCA/heatmaps.   Comparative and          Transcriptomics: NCBI BLAST, Galaxy (FastQC, HISAT2, featureCounts, DESeq2, fallback count matrix), g:Profiler.
 
 > ROADMAP AND MILESTONES (DEC 2026 TO JUN 2027)
